@@ -1,114 +1,68 @@
-<div align="center">
+![Aarush Rastogi — software, machine learning, and ideas worth building](./assets/aarush-profile-banner.svg)
 
-<img src="https://github.com/aarushrastogi123.png" width="150" style="border-radius:50%;" />
+# Hi, I'm Aarush
 
-# Hi 👋, I'm Aarush Rastogi
+I'm a B.Tech Computer Science student specializing in **Artificial Intelligence and Machine Learning**. I enjoy building web applications, exploring deep learning, and turning everyday problems into projects I can use and improve.
 
-### 🚀 CSE (AI/ML) Student | Full-Stack Developer | Machine Learning Enthusiast
+[LinkedIn](https://www.linkedin.com/in/aarush-rastogi/) · [Portfolio projects](https://github.com/aarushrastogi123?tab=repositories) · [Instagram](https://www.instagram.com/aarulifts._/)
 
-Building projects at the intersection of **Artificial Intelligence, Machine Learning, and Software Development**.
+## What I'm working on
 
-<p>
-  <a href="https://www.linkedin.com/in/aarush-rastogi/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/aarushrastogi123">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://aarushrastogi.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  <a href="https://leetcode.com/u/Ib2LekA9Pj/">
-    <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-  </a>
-</p>
+- **CampusOS:** bringing student academics and campus workflows into one progressive web app.
+- Strengthening my foundations in **data structures, algorithms, databases, and object-oriented programming**.
+- Developing practical skills in **full-stack development and machine learning**.
 
-</div>
+## Selected projects
 
----
+### CampusOS · Student workspace
 
-## 👨‍💻 About Me
+Attendance tracking, credit-weighted SGPA/CGPA calculations, and interfaces for campus errands, marketplace listings, resources, and community updates.
 
-- 🎓 B.Tech CSE student specializing in **Artificial Intelligence & Machine Learning**
-- 🧠 Interested in **Machine Learning, Full-Stack Development, and AI applications**
-- 💻 Strong foundation in **Python, DSA, DBMS, OOP, and Software Development**
-- 🏆 Co-Executive at **Computer Society of India – SRM NCR**
-- 👥 Managed events involving **2,000+ participants**
-- 🤝 Coordinated with **200+ volunteers**
-- 🚀 Worked on collaborations with **5+ brands across multiple industries**
-- 🌱 Currently improving my skills in **DSA, Web Development, and Machine Learning**
+Built with **React, TypeScript, Vite, Tailwind CSS, and Supabase**, with email sign-in links, account-scoped persistence, and PWA support. Shared cross-user feeds are still in development.
 
----
+[Explore CampusOS](https://campusosoffiicial.vercel.app/)
 
-## 🚀 Featured Projects
+### VOID · E-commerce platform
 
-### 🛒 VOID — Full-Stack E-Commerce Platform
+A full-stack commerce project covering authentication, product browsing, shopping carts, order management, and Razorpay integration.
 
-A full-stack e-commerce application implementing:
+**Stack:** Next.js, Node.js, Express.js, Firebase, PostgreSQL, Razorpay
 
-- 🔐 User Authentication
-- 🛍️ Product Browsing
-- 🛒 Shopping Cart
-- 📦 Order Management
-- 💳 Razorpay Payment Integration
+[View repository](https://github.com/aarushrastogi123/void-tshirts)
 
-**Tech Stack:** Next.js, Node.js, Express.js, Firebase, PostgreSQL, Razorpay
+### VisionDX · Retinal image classification
 
-🔗 [View Repository](https://github.com/aarushrastogi123/void-tshirts)
+A deep-learning project for classifying retinal images across **seven disease classes**, using a training dataset of **55,446 images**. The work includes preprocessing, CNN training, prediction, and evaluation.
 
----
+**Stack:** Python, TensorFlow, NumPy, Pandas
 
-### 🧠 VisionDX — Retinal Disease Detection System
+[View repository](https://github.com/aarushrastogi123/VisionDX-NEW)
 
-A deep learning-based system for retinal disease classification.
+## Languages and tools
 
-- 🔬 Classifies **7 retinal disease classes**
-- 🖼️ Trained using **55,446 training images**
-- 🤖 Built using CNNs and TensorFlow
-- 📊 Includes preprocessing, model training, prediction, and evaluation
+![Python, C++, Java, JavaScript, TypeScript, React, Next.js, Node.js, Express, TensorFlow, PostgreSQL, Firebase, Supabase, Git, and VS Code](https://skillicons.dev/icons?i=python,cpp,java,js,ts,react,nextjs,nodejs,express,tensorflow,postgres,firebase,supabase,git,vscode&perline=8)
 
-**Tech Stack:** Python, TensorFlow, CNNs, NumPy, Pandas
+| Area | Focus |
+| --- | --- |
+| Programming | Python, C++, Java, JavaScript, TypeScript |
+| Web development | React, Next.js, Node.js, Express, HTML, CSS |
+| Machine learning | TensorFlow, CNNs, data preparation, model evaluation |
+| Data and tooling | PostgreSQL, Firebase, Supabase, Git, GitHub |
 
-🔗 [View Repository](https://github.com/aarushrastogi123/VisionDX-NEW)
+## Beyond the code
+
+As a **Co-Executive at the Computer Society of India — SRM NCR**, I've worked on event management, volunteer coordination, and brand collaborations.
+
+- Events involving **2,000+ participants**
+- Coordination with **200+ volunteers**
+- Collaborations with **5+ brands** across industries
+
+These experiences have shaped how I communicate, organize work, and collaborate with a team.
+
+## Building consistently
+
+[![Aarush's GitHub contribution streak](https://streak-stats.demolab.com?user=aarushrastogi123&theme=dark&hide_border=true)](https://github.com/aarushrastogi123)
 
 ---
 
-## 🛠️ Languages & Tools
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=python,cpp,java,js,html,css,react,nextjs,nodejs,express,tensorflow,postgres,firebase,git,github,vscode" />
-
-</p>
-
----
-
-## 📊 GitHub Stats
-<p align="center"> 
-  <img src="https://streak-stats.demolab.com?user=aarushrastogi123&theme=tokyonight&hide_border=true" height="170" />
-</p>
-
----
-
-## 🌐 Connect With Me
-
-<p align="center">
-
-<a href="https://www.linkedin.com/in/aarush-rastogi/">
-<img src="https://skillicons.dev/icons?i=linkedin" />
-</a>
-
-<a href="https://github.com/aarushrastogi123">
-<img src="https://skillicons.dev/icons?i=github" />
-</a>
-<a href="https://www.instagram.com/aarulifts._/?hl=en">
-<img src="https://skillicons.dev/icons?i=instagram" />
-</a>
-
-</p>
-
----
-
-### 🔥 Always learning. Always building.
-
-⭐ Feel free to explore my repositories and connect with me!
+Interested in student-focused products, web development, or machine learning? [Let's connect on LinkedIn.](https://www.linkedin.com/in/aarush-rastogi/)
