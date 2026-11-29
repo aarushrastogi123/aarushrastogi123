@@ -8,19 +8,10 @@ I'm a B.Tech Computer Science student specializing in **Artificial Intelligence 
 
 ## What I'm working on
 
-- **CampusOS:** bringing student academics and campus workflows into one progressive web app.
 - Strengthening my foundations in **data structures, algorithms, databases, and object-oriented programming**.
 - Developing practical skills in **full-stack development and machine learning**.
 
 ## Selected projects
-
-### CampusOS · Student workspace
-
-Attendance tracking, credit-weighted SGPA/CGPA calculations, and interfaces for campus errands, marketplace listings, resources, and community updates.
-
-Built with **React, TypeScript, Vite, Tailwind CSS, and Supabase**, with email sign-in links, account-scoped persistence, and PWA support. Shared cross-user feeds are still in development.
-
-[Explore CampusOS](https://campusosoffiicial.vercel.app/)
 
 ### VOID · E-commerce platform
 
