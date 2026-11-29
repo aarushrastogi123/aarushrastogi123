@@ -1,59 +1,51 @@
-![Aarush Rastogi — software, machine learning, and ideas worth building](./assets/aarush-profile-banner.svg)
+<p align="center">
+  <img src="./assets/aarush-profile-banner.svg" alt="Aarush Rastogi — learn, build, iterate" width="100%" />
+</p>
 
-# Hi, I'm Aarush
+<h2 align="center">Hi, I'm Aarush</h2>
 
-I'm a B.Tech Computer Science student specializing in **Artificial Intelligence and Machine Learning**. I enjoy building web applications, exploring deep learning, and turning everyday problems into projects I can use and improve.
+<p align="center">
+  B.Tech Computer Science · Artificial Intelligence &amp; Machine Learning<br />
+  Curious about software. Always learning.
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/aarush-rastogi/) · [Portfolio projects](https://github.com/aarushrastogi123?tab=repositories) · [Instagram](https://www.instagram.com/aarulifts._/)
-
-## What I'm working on
-
-- Strengthening my foundations in **data structures, algorithms, databases, and object-oriented programming**.
-- Developing practical skills in **full-stack development and machine learning**.
-
-## Selected projects
-
-### VOID · E-commerce platform
-
-A full-stack commerce project covering authentication, product browsing, shopping carts, order management, and Razorpay integration.
-
-**Stack:** Next.js, Node.js, Express.js, Firebase, PostgreSQL, Razorpay
-
-[View repository](https://github.com/aarushrastogi123/void-tshirts)
-
-### VisionDX · Retinal image classification
-
-A deep-learning project for classifying retinal images across **seven disease classes**, using a training dataset of **55,446 images**. The work includes preprocessing, CNN training, prediction, and evaluation.
-
-**Stack:** Python, TensorFlow, NumPy, Pandas
-
-[View repository](https://github.com/aarushrastogi123/VisionDX-NEW)
-
-## Languages and tools
-
-![Python, C++, Java, JavaScript, TypeScript, React, Next.js, Node.js, Express, TensorFlow, PostgreSQL, Firebase, Supabase, Git, and VS Code](https://skillicons.dev/icons?i=python,cpp,java,js,ts,react,nextjs,nodejs,express,tensorflow,postgres,firebase,supabase,git,vscode&perline=8)
-
-| Area | Focus |
-| --- | --- |
-| Programming | Python, C++, Java, JavaScript, TypeScript |
-| Web development | React, Next.js, Node.js, Express, HTML, CSS |
-| Machine learning | TensorFlow, CNNs, data preparation, model evaluation |
-| Data and tooling | PostgreSQL, Firebase, Supabase, Git, GitHub |
-
-## Beyond the code
-
-As a **Co-Executive at the Computer Society of India — SRM NCR**, I've worked on event management, volunteer coordination, and brand collaborations.
-
-- Events involving **2,000+ participants**
-- Coordination with **200+ volunteers**
-- Collaborations with **5+ brands** across industries
-
-These experiences have shaped how I communicate, organize work, and collaborate with a team.
-
-## Building consistently
-
-[![Aarush's GitHub contribution streak](https://streak-stats.demolab.com?user=aarushrastogi123&theme=dark&hide_border=true)](https://github.com/aarushrastogi123)
+<p align="center">
+  <a href="https://www.linkedin.com/in/aarush-rastogi/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0d1711?style=for-the-badge&amp;logo=linkedin&amp;logoColor=a3e635&amp;labelColor=18291f" alt="Connect on LinkedIn" /></a>
+  <a href="https://github.com/aarushrastogi123"><img src="https://img.shields.io/badge/GitHub-Follow-0d1711?style=for-the-badge&amp;logo=github&amp;logoColor=a3e635&amp;labelColor=18291f" alt="Follow on GitHub" /></a>
+  <a href="https://www.instagram.com/aarulifts._/"><img src="https://img.shields.io/badge/Instagram-Say_hello-0d1711?style=for-the-badge&amp;logo=instagram&amp;logoColor=a3e635&amp;labelColor=18291f" alt="Find me on Instagram" /></a>
+</p>
 
 ---
 
-Interested in student-focused products, web development, or machine learning? [Let's connect on LinkedIn.](https://www.linkedin.com/in/aarush-rastogi/)
+<h3 align="center">My toolkit</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,cpp,java,js,ts,html,css&amp;theme=dark" alt="Python, C++, Java, JavaScript, TypeScript, HTML, and CSS" /><br /><br />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,tensorflow,postgres,firebase&amp;theme=dark" alt="React, Next.js, Node.js, Express, TensorFlow, PostgreSQL, and Firebase" /><br /><br />
+  <img src="https://skillicons.dev/icons?i=supabase,git,github,vscode&amp;theme=dark" alt="Supabase, Git, GitHub, and VS Code" />
+</p>
+
+---
+
+<h3 align="center">Beyond the keyboard</h3>
+
+<p align="center">
+  Co-Executive · Computer Society of India, SRM NCR<br />
+  Events, teamwork, and community.
+</p>
+
+<p align="center">
+  <img src="./assets/community-impact.svg" alt="Experience with events involving 2,000+ participants, coordination of 200+ volunteers, and collaborations with 5+ brands" width="100%" />
+</p>
+
+---
+
+<h3 align="center">A little progress, every day</h3>
+
+<p align="center">
+  <a href="https://github.com/aarushrastogi123">
+    <img src="https://streak-stats.demolab.com?user=aarushrastogi123&amp;theme=dark&amp;hide_border=true&amp;background=0D1711&amp;ring=A3E635&amp;fire=A3E635&amp;currStreakLabel=A3E635&amp;sideLabels=B2C5B7&amp;dates=91AB99" alt="Aarush's GitHub contribution streak" />
+  </a>
+</p>
+
+<p align="center"><sub>Learn. Build. Iterate.</sub></p>
