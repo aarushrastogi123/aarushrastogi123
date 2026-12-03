@@ -25,21 +25,6 @@
   <img src="https://skillicons.dev/icons?i=supabase,git,github,vscode&amp;theme=dark" alt="Supabase, Git, GitHub, and VS Code" />
 </p>
 
----
-
-<h3 align="center">Beyond the keyboard</h3>
-
-<p align="center">
-  Co-Executive · Computer Society of India, SRM NCR<br />
-  Events, teamwork, and community.
-</p>
-
-<p align="center">
-  <img src="./assets/community-impact.svg" alt="Experience with events involving 2,000+ participants, coordination of 200+ volunteers, and collaborations with 5+ brands" width="100%" />
-</p>
-
----
-
 <h3 align="center">A little progress, every day</h3>
 
 <p align="center">
