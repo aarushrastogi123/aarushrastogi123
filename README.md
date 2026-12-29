@@ -1,36 +1,48 @@
-<p align="center">
-  <img src="./assets/aarush-profile-banner.svg" alt="Aarush Rastogi — learn, build, iterate" width="100%" />
-</p>
+<img src="./assets/aarush.svg" width="100%" alt="Aarush Rastogi — Full-stack developer building web apps, machine learning tools and games" />
 
-<h2 align="center">Hi, I'm Aarush</h2>
+I build web apps, train computer vision models and make games I can play with friends. I work across the stack, from the first React screen to the API and database behind it.
 
-<p align="center">
-  B.Tech Computer Science · Artificial Intelligence &amp; Machine Learning<br />
-  Curious about software. Always learning.
-</p>
+Lately, I’ve been working on **SideQuest**. The design challenge I like most is keeping each player’s mission secret when everyone shares one phone.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/aarush-rastogi/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0d1711?style=for-the-badge&amp;logo=linkedin&amp;logoColor=a3e635&amp;labelColor=18291f" alt="Connect on LinkedIn" /></a>
-  <a href="https://github.com/aarushrastogi123"><img src="https://img.shields.io/badge/GitHub-Follow-0d1711?style=for-the-badge&amp;logo=github&amp;logoColor=a3e635&amp;labelColor=18291f" alt="Follow on GitHub" /></a>
-  <a href="https://www.instagram.com/aarulifts._/"><img src="https://img.shields.io/badge/Instagram-Say_hello-0d1711?style=for-the-badge&amp;logo=instagram&amp;logoColor=a3e635&amp;labelColor=18291f" alt="Find me on Instagram" /></a>
-</p>
+[LinkedIn](https://www.linkedin.com/in/aarush-rastogi/) · [Instagram](https://www.instagram.com/aarulifts._/) · [Repositories](https://github.com/aarushrastogi123?tab=repositories)
 
----
+## Live projects
 
-<h3 align="center">My toolkit</h3>
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://irlsidequest.vercel.app/"><img src="./assets/sidequest.svg" width="100%" alt="Open SideQuest — homepage preview" /></a>
+<br />
+<strong><a href="https://irlsidequest.vercel.app/">SideQuest ↗</a></strong>
+<p>Pass one phone around, complete secret missions and try to catch your friends bluffing.</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://neondashgame.vercel.app/"><img src="./assets/neon-dash.svg" width="100%" alt="Open Neon Dash — homepage preview" /></a>
+<br />
+<strong><a href="https://neondashgame.vercel.app/">Neon Dash ↗</a></strong>
+<p>Dodge obstacles and collect neon cores in a synthwave endless runner.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://void-tees.vercel.app/"><img src="./assets/void.svg" width="100%" alt="Open VOID — homepage preview" /></a>
+<br />
+<strong><a href="https://void-tees.vercel.app/">VOID ↗</a></strong>
+<p>Explore oversized streetwear, pick a size and build a cart.</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://visiondx.vercel.app/"><img src="./assets/visiondx.svg" width="100%" alt="Open VisionDX — homepage preview" /></a>
+<br />
+<strong><a href="https://visiondx.vercel.app/">VisionDX ↗</a></strong>
+<p>Explore how a ResNet-50 model classifies retinal images across seven categories.</p>
+</td>
+</tr>
+</table>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,java,js,ts,html,css&amp;theme=dark" alt="Python, C++, Java, JavaScript, TypeScript, HTML, and CSS" /><br /><br />
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,tensorflow,postgres,firebase&amp;theme=dark" alt="React, Next.js, Node.js, Express, TensorFlow, PostgreSQL, and Firebase" /><br /><br />
-  <img src="https://skillicons.dev/icons?i=supabase,git,github,vscode&amp;theme=dark" alt="Supabase, Git, GitHub, and VS Code" />
-</p>
+**More frontend work** · [Jawed Habib salon website ↗](https://jawedhabib-rne.vercel.app/)
 
-<h3 align="center">A little progress, every day</h3>
+## What I work with
 
-<p align="center">
-  <a href="https://github.com/aarushrastogi123">
-    <img src="https://streak-stats.demolab.com?user=aarushrastogi123&amp;theme=dark&amp;hide_border=true&amp;background=0D1711&amp;ring=A3E635&amp;fire=A3E635&amp;currStreakLabel=A3E635&amp;sideLabels=B2C5B7&amp;dates=91AB99" alt="Aarush's GitHub contribution streak" />
-  </a>
-</p>
-
-<p align="center"><sub>Learn. Build. Iterate.</sub></p>
+- **Frontend** — TypeScript, React, Next.js, Tailwind CSS
+- **Backend and data** — Python, FastAPI, Node.js, PostgreSQL, Firebase
+- **Machine learning** — PyTorch, scikit-learn, NumPy, pandas
