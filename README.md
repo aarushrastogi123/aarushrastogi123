@@ -29,7 +29,8 @@
 
 <p align="center">
   <a href="https://github.com/aarushrastogi123">
-    <img src="https://streak-stats.demolab.com?user=aarushrastogi123&amp;theme=dark&amp;hide_border=true&amp;background=0D1711&amp;ring=A3E635&amp;fire=A3E635&amp;currStreakLabel=A3E635&amp;sideLabels=B2C5B7&amp;dates=91AB99" alt="Aarush's GitHub contribution streak" />
+    <img src="https://img.shields.io/badge/Longest%20streak-12%20days-A3E635?style=for-the-badge&amp;labelColor=0D1711" alt="Longest streak: 12 days" /><br />
+    <sub>December 8–19, 2026</sub>
   </a>
 </p>
 
